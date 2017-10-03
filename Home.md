@@ -1,6 +1,4 @@
-# Eviction Lab Map and Data Tool
-
-## Roadmap
+# Roadmap
   - [Milestone 1 (UI Components)](https://github.com/EvictionLab/eviction-maps/milestone/1)
     - No Release
     - Date: October 14, 2017
